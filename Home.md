@@ -14,6 +14,46 @@ Until then, some tasks need to be done manually, after everything has been built
 After successful installation, the screen should look like this. If there is weird html output without images and plain text, then likely some port settings did not work and the pages generated have wrong URLs inside.
 
 [[screenshots/Screenshot 2020-01-24 at 14.38.53.png]]
-[[screenshots/Screenshot 2020-01-24 at 14.38.53.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.39.06.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.39.06.png]]
 
-[[screenshots/Screenshot 2020-01-24 at 14.38.53.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.39.56.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.43.32.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.46.49.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.47.03.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.49.41.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.51.10.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.51.21.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.52.14.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.52.23.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.52.36.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.52.58.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.53.01.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.53.04.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.54.14.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.54.38.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.54.55.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.55.00.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.55.12.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.55.38.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.55.59.png]]
+
+[[screenshots/Screenshot 2020-01-24 at 14.56.06.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.56.16.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.56.33.png]]
+[[screenshots/Screenshot 2020-01-24 at 14.57.08.png]]
