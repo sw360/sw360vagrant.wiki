@@ -87,25 +87,27 @@ __Important__ The setup account does not belong to a group. Thus, not all view a
 
 # Import User Accounts for Testing
 
-Click the SW360 `Admin` menu which is at the right and selection the `User item
+Assuming you are still logged in, the main view of SW360 looks as follows:
 
 [[screenshots/Screenshot 2020-01-24 at 14.54.55.png]]
 
-At the bottom of that view, select a User file to import for testing. Skip it if you will create users differently.
+Click the SW360 `Admin` menu which is at the right and selection the `User` item.
 
 [[screenshots/Screenshot 2020-01-24 at 14.55.00.png]]
 
-You can find a user file to import in the `sw360vagrant` project in the folder `shared`.
+At the bottom of that view, select a User file to import for testing. Skip it if you will create users differently.
 
 [[screenshots/Screenshot 2020-01-24 at 14.55.12.png]]
 
-After the user have been imported successfully, they should appear in the table view.
+You can find a user file to import in the `sw360vagrant` project in the folder `shared`.
 
 [[screenshots/Screenshot 2020-01-24 at 14.55.38.png]]
 
-Then, you can sign out and use the provided user login data to login with regular user accounts.
+After the user have been imported successfully, they should appear in the table view.
 
 [[screenshots/Screenshot 2020-01-24 at 14.55.59.png]]
+
+After the user have been imported successfully, they should appear in the table view.
 
 # Real Login
 
