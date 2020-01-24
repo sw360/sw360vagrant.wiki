@@ -31,15 +31,15 @@ Then, in `Configuration` >  `Instance Settings` > `User Authentication` > `Gener
 
 [[screenshots/Screenshot 2020-01-24 at 14.46.49.png]]
 
-Then, in the `SW360` area >  `Publishing` > `Import` klick on the plus sign in order to import the *.lar file for public pages.
+Depending on your preferences make appropriate selections according to the screenshot. It is not advisable to allow users to self register in order to access the SW360 data.
 
 [[screenshots/Screenshot 2020-01-24 at 14.47.03.png]]
 
-As for import settings, follow the selection as shown on the screenshot.
+Then, in the `SW360` area >  `Publishing` > `Import` klick on the plus sign in order to import the *.lar file for public pages.
 
 [[screenshots/Screenshot 2020-01-24 at 14.49.41.png]]
 
-It is very important that for the `PublicPages.lar` file the selection `Public Pages` is made.
+As for import settings, follow the selection as shown on the screenshot. It is very important that for the `PublicPages.lar` file the selection `Public Pages` is made.
 
 [[screenshots/Screenshot 2020-01-24 at 14.51.10.png]]
 
