@@ -14,4 +14,3 @@ Until then, some tasks need to be done manually, after everything has been built
 After successful installation, the screen should look like this. If there is weird html output without images and plain text, then likely some port settings did not work and the pages generated have wrong URLs inside.
 
 
-
