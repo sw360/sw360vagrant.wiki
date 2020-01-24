@@ -39,25 +39,42 @@ As for import settings, follow the selection as shown on the screenshot.
 
 [[screenshots/Screenshot 2020-01-24 at 14.49.41.png]]
 
-Importing permission makes sure that pages are visible according to users rights. For public pages, it is irrelevant at the moment.
+It is very important that for the `PublicPages.lar` file the selection `Public Pages` is made.
 
 [[screenshots/Screenshot 2020-01-24 at 14.51.10.png]]
 
+Importing permission makes sure that pages are visible according to users rights. For public pages, it is irrelevant at the moment.
+
 [[screenshots/Screenshot 2020-01-24 at 14.52.14.png]]
+
+Overwriting and the write as current user needs to be selected.
 
 [[screenshots/Screenshot 2020-01-24 at 14.51.21.png]]
 
+After successful importing the following view should appear.
+
 [[screenshots/Screenshot 2020-01-24 at 14.52.23.png]]
+
+The same steps shall be repeated for the `PrivatePages.lar` file.
 
 [[screenshots/Screenshot 2020-01-24 at 14.52.36.png]]
 
+Make sure that `Private Pages` is selected. Follow the other selections made as shown on the screenshots.
+
 [[screenshots/Screenshot 2020-01-24 at 14.52.58.png]]
+
+Importing permissions ...
 
 [[screenshots/Screenshot 2020-01-24 at 14.53.01.png]]
 
+Mirror with overwriting, use the current author ...
+
 [[screenshots/Screenshot 2020-01-24 at 14.53.04.png]]
 
+Then the successful result should be shown like this: 
+
 [[screenshots/Screenshot 2020-01-24 at 14.54.14.png]]
+
 
 [[screenshots/Screenshot 2020-01-24 at 14.54.38.png]]
 [[screenshots/Screenshot 2020-01-24 at 14.54.55.png]]
