@@ -1,4 +1,4 @@
-# After Vagrant Ran Successfully ...
+# Starting SW360 for the First Time
 
 So, the vagrant setup has deployed sw360, but unfortunately, there is some major issue: With Liferay, certain configuration need to be applied manually in the UI. If you would know how to import *.lar files and apply some setting from the command line (without implementing an approach based on HTML testing frameworks, like selenium), please let us know.
 
@@ -27,9 +27,10 @@ After successful installation, the screen should look like this. If there is wei
 
 [[screenshots/Screenshot 2020-01-24 at 14.51.10.png]]
 
+[[screenshots/Screenshot 2020-01-24 at 14.52.14.png]]
+
 [[screenshots/Screenshot 2020-01-24 at 14.51.21.png]]
 
-[[screenshots/Screenshot 2020-01-24 at 14.52.14.png]]
 [[screenshots/Screenshot 2020-01-24 at 14.52.23.png]]
 
 [[screenshots/Screenshot 2020-01-24 at 14.52.36.png]]
