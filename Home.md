@@ -9,7 +9,7 @@ Until then, some tasks need to be done manually, after everything has been built
 * set the default area to be SW360 when users login to liferay
 * apply some more settings, like users cannot create accounts on their own
 
-# Step by Step
+# First Login
 
 After successful installation, the screen should look like this. If there is weird html output without images and plain text, then likely some port settings did not work and the pages generated have wrong URLs inside.
 
@@ -18,6 +18,8 @@ After successful installation, the screen should look like this. If there is wei
 Sign in at the icon at the upper left corner. If you did not change the values in `configuration.rb`the default login is `setup@sw360.org` and `sw360fossy`.
 
 [[screenshots/Screenshot 2020-01-24 at 14.39.06.png]]
+
+# User Settings in SW360
 
 Go into the control panel area which can be unfold by clicking in the upper left corner. In this area, go for Users > Password Policies and disable `change Required` if you wish to do so. Click on Save to save the selection.
 
@@ -34,6 +36,8 @@ Then, in `Configuration` >  `Instance Settings` > `User Authentication` > `Gener
 Depending on your preferences make appropriate selections according to the screenshot. It is not advisable to allow users to self register in order to access the SW360 data.
 
 [[screenshots/Screenshot 2020-01-24 at 14.47.03.png]]
+
+# Import *.lar Files
 
 Then, in the `SW360` area >  `Publishing` > `Import` klick on the plus sign in order to import the *.lar file for public pages.
 
@@ -77,9 +81,11 @@ Then the successful result should be shown like this:
 
 If you click then the liferay logo at the upper left corner where the SW360 is, you will return to the application and the following screen should appear. Click `Start` to open the private pages. You are still logged in, so the setup account is used to view the pages. 
 
-__Important__ The setup acvcount does not belong to a group. Thus, not all view are functional because they require a group membership to work correctly.
+__Important__ The setup account does not belong to a group. Thus, not all view are functional because they require a group membership to work correctly.
 
 [[screenshots/Screenshot 2020-01-24 at 14.54.38.png]]
+
+# Import User Accounts for Testing
 
 Click the SW360 `Admin` menu which is at the right and selection the `User item
 
@@ -100,6 +106,8 @@ After the user have been imported successfully, they should appear in the table 
 Then, you can sign out and use the provided user login data to login with regular user accounts.
 
 [[screenshots/Screenshot 2020-01-24 at 14.55.59.png]]
+
+# Real Login
 
 One example user is `user@sw360.org` with the password `12345`. Note that in the import file with the example accounts, the passwort is provided with a hash. If you would like to generate new (salted) hashes, you can change your password and export the user list using the same portlet where you have imported the users. This functionality can be also used to migrate accounts between users.
 
