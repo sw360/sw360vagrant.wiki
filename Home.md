@@ -75,19 +75,44 @@ Then the successful result should be shown like this:
 
 [[screenshots/Screenshot 2020-01-24 at 14.54.14.png]]
 
+If you click then the liferay logo at the upper left corner where the SW360 is, you will return to the application and the following screen should appear. Click `Start` to open the private pages. You are still logged in, so the setup account is used to view the pages. 
+
+__Important__ The setup acvcount does not belong to a group. Thus, not all view are functional because they require a group membership to work correctly.
 
 [[screenshots/Screenshot 2020-01-24 at 14.54.38.png]]
+
+Click the SW360 `Admin` menu which is at the right and selection the `User item
+
 [[screenshots/Screenshot 2020-01-24 at 14.54.55.png]]
+
+At the bottom of that view, select a User file to import for testing. Skip it if you will create users differently.
 
 [[screenshots/Screenshot 2020-01-24 at 14.55.00.png]]
 
+You can find a user file to import in the `sw360vagrant` project in the folder `shared`.
+
 [[screenshots/Screenshot 2020-01-24 at 14.55.12.png]]
+
+After the user have been imported successfully, they should appear in the table view.
 
 [[screenshots/Screenshot 2020-01-24 at 14.55.38.png]]
 
+Then, you can sign out and use the provided user login data to login with regular user accounts.
+
 [[screenshots/Screenshot 2020-01-24 at 14.55.59.png]]
 
+One example user is `user@sw360.org` with the password `12345`. Note that in the import file with the example accounts, the passwort is provided with a hash. If you would like to generate new (salted) hashes, you can change your password and export the user list using the same portlet where you have imported the users. This functionality can be also used to migrate accounts between users.
+
 [[screenshots/Screenshot 2020-01-24 at 14.56.06.png]]
+
+After the successful login, SW360 will look as follows.
+
 [[screenshots/Screenshot 2020-01-24 at 14.56.16.png]]
+
+After the successful login, SW360 will look as in the following screenshot.
+
 [[screenshots/Screenshot 2020-01-24 at 14.56.33.png]]
+
+For example, click on `Projects` to see that no projects have been created so far ...
+
 [[screenshots/Screenshot 2020-01-24 at 14.57.08.png]]
