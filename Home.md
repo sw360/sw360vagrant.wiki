@@ -1,3 +1,14 @@
+# sw360vagrant
+
+The vagrant setup installs an entire sw360 server inside one virtual machine. It can be used for different virtual machine environments, currently, there is support for virtualbox and AWS EC2 instances.
+
+The basic approach for running the setup is provided by the readme file of the project. Here you will find two main things: 
+
+1. Technical description of the sw360vagrant setup
+2. What to do after the sw360vagrant setup has been finished.
+
+What to do after the sw360vagrant setup has finished, is described further below.
+
 # Starting SW360 for the First Time
 
 So, the vagrant setup has deployed sw360, but unfortunately, there is some major issue: With Liferay, certain configuration need to be applied manually in the UI. If you would know how to import *.lar files and apply some setting from the command line (without implementing an approach based on HTML testing frameworks, like selenium), please let us know.
