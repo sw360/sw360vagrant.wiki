@@ -1,6 +1,9 @@
 # sw360vagrant
 
-The vagrant setup installs an entire sw360 server inside one virtual machine. It can be used for different virtual machine environments, currently, there is support for virtualbox and AWS EC2 instances.
+The vagrant setup installs an entire sw360 server inside one virtual machine. It can be used for different virtual machine environments, currently, there is support for virtualbox and AWS EC2 instances. Basically required:
+
+* Hypervisor, most likely VirtualBox
+* Vagrant including plugin vagrant-aws, and if required, proxy
 
 The basic approach for running the setup is provided by the readme file of the project. Here you will find two main things: 
 
