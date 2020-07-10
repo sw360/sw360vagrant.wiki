@@ -13,6 +13,36 @@ The basic approach for running the setup is provided by the readme file of the p
 
 What to do after the sw360vagrant setup has finished, is described further below.
 
+# MacOS Installation Notes
+
+If you are considering to use the Mac platform, you should really consider installing Homebrew https://brew.sh/. For the further the following packages need to be installed:
+
+```
+brew cask install virtualbox
+brew cask install vagrant
+```
+
+This is to run the `sw360vagrant` in general. But, for machos there are three issues:
+
+* there is no wget util
+* there is only a old version of the bash shell (3.2)
+* the linux tool `realpath`isnot available.
+
+Therefore the following tools need to be installed:
+
+```
+brew install wget
+brew install bash
+brew install coreutils
+```
+
+Then, as with other Ones (such as Ubuntu), you will need: 
+
+```
+vagrant plugin install vagrant-aws
+vagrant plugin install vagrant-disksize
+```
+
 # Starting SW360 for the First Time
 
 So, the vagrant setup has deployed sw360, but unfortunately, there is some major issue: With Liferay, certain configuration need to be applied manually in the UI. If you would know how to import *.lar files and apply some setting from the command line (without implementing an approach based on HTML testing frameworks, like selenium), please let us know.
