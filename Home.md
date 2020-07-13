@@ -36,7 +36,7 @@ brew install bash
 brew install coreutils
 ```
 
-Then, as with other Ones (such as Ubuntu), you will need: 
+Then, as with other OSes (such as Ubuntu), you will need: 
 
 ```
 vagrant plugin install vagrant-aws
