@@ -18,10 +18,9 @@ After login the sw360 is not setup, thus the server does not display much, but a
 
 # User and Login Settings in Liferay
 
-Go into the control panel area by clicking the items icon in the upper right corner and select the control panel tab:
+Go into the control panel area by clicking the items icon (nine small cubes) in the upper right corner and select the control panel tab:
 
 [[screenshots/Screenshot 2020-08-13 at 20.09.41.png]]
-
 
 In this area, go for Security > Password Policies:
 
