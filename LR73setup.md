@@ -38,7 +38,7 @@ In this area, select `Default User Associations` to enter SW360 and apply it als
 
 [[screenshots/Screenshot 2020-08-13 at 20.10.30.png]]
 
-Then, in `Configuration` >  `Instance Settings` > `User Authentication` > `General` to disable all kind of auto login to make sure only authenticated users can log in.
+Then, in `Configuration` >  `Instance Settings` > `User Authentication` > `General` to disable all kind of auto login to make sure only authenticated users can log in. You may want to switch off the e-mail verification, because for most of the development times it will not be of much value.
 
 [[screenshots/Screenshot 2020-08-13 at 20.10.50.png]]
 
