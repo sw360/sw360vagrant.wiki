@@ -1,173 +1,126 @@
-# sw360vagrant
+After successful installation, the vagrant ends like the following terminal output:
 
-The vagrant setup installs an entire sw360 server inside one virtual machine. It can be used for different virtual machine environments, currently, there is support for virtualbox and AWS EC2 instances. Basically required:
+[[screenshots/Screenshot 2020-08-13 at 20.07.32.png]]
 
-* Shell environment (bash...) and involved tools, such as wget for downloading software
-* Hypervisor, most likely VirtualBox
-* Vagrant including plugin vagrant-aws, and if required, proxy
+Then if you open the server with the URL `https://localhost:8443/` the following screen should appear:
 
-The basic approach for running the setup is provided by the readme file of the project. Here you will find two main things: 
+[[screenshots/Screenshot 2020-08-13 at 20.07.32.png]]
 
-1. Technical description of the sw360vagrant setup
-2. What to do after the sw360vagrant setup has been finished.
-
-What to do after the sw360vagrant setup has finished, is described further below.
-
-# MacOS Installation Notes
-
-If you are considering to use the Mac platform, you should really consider installing Homebrew https://brew.sh/. For the further the following packages need to be installed:
-
-```
-brew cask install virtualbox
-brew cask install vagrant
-```
-
-This is to run the `sw360vagrant` in general. But, for machos there are three issues:
-
-* there is no wget util
-* there is only a old version of the bash shell (3.2)
-* the linux tool `realpath`isnot available.
-
-Therefore the following tools need to be installed:
-
-```
-brew install wget
-brew install bash
-brew install coreutils
-```
-
-Then, as with other OSes (such as Ubuntu), you will need: 
-
-```
-vagrant plugin install vagrant-aws
-vagrant plugin install vagrant-disksize
-```
-
-# Starting SW360 for the First Time
-
-So, the vagrant setup has deployed sw360, but unfortunately, there is some major issue: With Liferay, certain configuration need to be applied manually in the UI. If you would know how to import *.lar files and apply some setting from the command line (without implementing an approach based on HTML testing frameworks, like selenium), please let us know.
-
-Until then, some tasks need to be done manually, after everything has been built up:
-
-* import *.lar files
-* set password policies not to change after first login (it is annoying when developing)
-* set the default area to be SW360 when users login to liferay
-* apply some more settings, like users cannot create accounts on their own
-
-# Setup Login
-
-After successful installation, the screen should look like this. If there is weird html output without images and plain text, then likely some port settings did not work and the pages generated have wrong URLs inside.
-
-[[screenshots/Screenshot 2020-01-24 at 14.38.53.png]]
+Note that the actual image changes with every liferay version. If there is weird html output without images and plain text, then likely some port settings did not work and the pages generated have wrong URLs inside.
 
 Sign in at the icon at the upper left corner. If you did not change the values in `configuration.rb`the default login is `setup@sw360.org` and `sw360fossy`.
 
-[[screenshots/Screenshot 2020-01-24 at 14.39.06.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.09.26.png]]
 
-# User Settings in SW360
+After login the sw360 is not setup, thus the server does not display much, but a screen like the following:
 
-Go into the control panel area which can be unfold by clicking in the upper left corner. In this area, go for Users > Password Policies and disable `change Required` if you wish to do so. Click on Save to save the selection.
+[[screenshots/Screenshot 2020-08-13 at 20.09.33.png]]
 
-[[screenshots/Screenshot 2020-01-24 at 14.39.56.png]]
+# User and Login Settings in Liferay
 
-Then, in `Configuration` >  `Instance Settings` > `Users` > `Default User Associations` to enter SW360 and apply it also to existing users. Click on Save to save the selection.
+Go into the control panel area by clicking the items icon in the upper right corner and select the control panel tab:
 
-[[screenshots/Screenshot 2020-01-24 at 14.43.32.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.09.41.png]]
+
+
+In this area, go for Security > Password Policies:
+
+[[screenshots/Screenshot 2020-08-13 at 20.09.53.png]]
+
+Edit this password policy and disable `change Required` if you wish to do so. Click on Save at the bottom of the page to save the selection.
+
+[[screenshots/Screenshot 2020-08-13 at 20.09.59.png]]
+
+Then, go: in `Configuration` >  `Instance Settings` > `Users` >
+
+[[screenshots/Screenshot 2020-08-13 at 20.10.17.png]]
+
+In this area, select `Default User Associations` to enter SW360 and apply it also to existing users. Click on Save to save the selection:
+
+[[screenshots/Screenshot 2020-08-13 at 20.10.30.png]]
 
 Then, in `Configuration` >  `Instance Settings` > `User Authentication` > `General` to disable all kind of auto login to make sure only authenticated users can log in.
 
-[[screenshots/Screenshot 2020-01-24 at 14.46.49.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.10.50.png]]
 
-Depending on your preferences make appropriate selections according to the screenshot. It is not advisable to allow users to self register in order to access the SW360 data.
+Finally, sice Liferay 7.3 some of the bundled modules need to be activated:
 
-[[screenshots/Screenshot 2020-01-24 at 14.47.03.png]]
+* jquery
+* font awesome
 
-# Import *.lar Files
+In oder to do this, please select from the `Configuration` >  `System Settings` > `Third Party` and go to jquery:
 
-Then, in the `SW360` area >  `Publishing` > `Import` klick on the plus sign in order to import the *.lar file for public pages.
+[[screenshots/Screenshot 2020-08-13 at 20.27.08.png]]
 
-[[screenshots/Screenshot 2020-01-24 at 14.49.41.png]]
+Do the same for Font Awesome:
+
+[[screenshots/Screenshot 2020-08-13 at 20.27.13.png]]
+
+# Setup SW360 for Liferay: Import *.lar Files
+
+For the setup of SW360 in Liferay, the portal description files, `*.lar` files need not be imported. there is no way except from doing this in the UI. If we are wrong with this, please let us know, because it is very annoying that these ever occurring steps cannot be automated with Liferay.
+
+In order to go ahead, switch to the `SW360` area where you can apply site settings:
+
+[[screenshots/Screenshot 2020-08-13 at 20.11.20.png]]
+
+The go into >  `Publishing` > `Import` which shows like this:
+
+[[screenshots/Screenshot 2020-08-13 at 20.11.25.png]]
+
+Then, click on the plus sign in order to import the *.lar file for public pages. You will find the lar files in the `frontend/configuration` folder of the sw360 repository.
+
+[[screenshots/Screenshot 2020-08-13 at 20.23.15.png]]
 
 As for import settings, follow the selection as shown on the screenshot. It is very important that for the `PublicPages.lar` file the selection `Public Pages` is made.
 
-[[screenshots/Screenshot 2020-01-24 at 14.51.10.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.23.26.png]]
 
-Importing permission makes sure that pages are visible according to users rights. For public pages, it is irrelevant at the moment.
+Importing permission makes sure that pages are visible according to users rights. For public pages, it is irrelevant at the moment. Overwriting and the write as current user needs to be selected.
 
-[[screenshots/Screenshot 2020-01-24 at 14.52.14.png]]
+After successful importing, the same steps shall be repeated for the `PrivatePages.lar` file.
 
-Overwriting and the write as current user needs to be selected.
+[[screenshots/Screenshot 2020-08-13 at 20.23.48.png]]
 
-[[screenshots/Screenshot 2020-01-24 at 14.51.21.png]]
+Make sure that `Private Pages` is selected. Follow the other selections made as shown on the screenshot ... importing permissions ... mirror with overwriting, use the current author ...
 
-After successful importing the following view should appear.
+[[screenshots/Screenshot 2020-08-13 at 20.23.53.png]]
 
-[[screenshots/Screenshot 2020-01-24 at 14.52.23.png]]
 
-The same steps shall be repeated for the `PrivatePages.lar` file.
+If you click then the liferay logo at the upper left corner where the SW360 is, you will return to the application and the following screen should appear:
 
-[[screenshots/Screenshot 2020-01-24 at 14.52.36.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.24.18.png]]
 
-Make sure that `Private Pages` is selected. Follow the other selections made as shown on the screenshots.
+You can close the left menu area by clicking on the upper left icon:
 
-[[screenshots/Screenshot 2020-01-24 at 14.52.58.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.24.21.png]]
 
-Importing permissions ...
-
-[[screenshots/Screenshot 2020-01-24 at 14.53.01.png]]
-
-Mirror with overwriting, use the current author ...
-
-[[screenshots/Screenshot 2020-01-24 at 14.53.04.png]]
-
-Then the successful result should be shown like this: 
-
-[[screenshots/Screenshot 2020-01-24 at 14.54.14.png]]
-
-If you click then the liferay logo at the upper left corner where the SW360 is, you will return to the application and the following screen should appear. Click `Start` to open the private pages. You are still logged in, so the setup account is used to view the pages. 
+Click `Start` to open the private pages. You are still logged in, so the setup account is used to view the pages.
 
 __Important__ The setup account does not belong to a group. Thus, not all view are functional because they require a group membership to work correctly.
 
-[[screenshots/Screenshot 2020-01-24 at 14.54.38.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.24.31.png]]
 
 # Import User Accounts for Testing
 
-Assuming you are still logged in, the main view of SW360 looks as follows:
-
-[[screenshots/Screenshot 2020-01-24 at 14.54.55.png]]
-
 Click the SW360 `Admin` menu which is at the right and selection the `User` item.
 
-[[screenshots/Screenshot 2020-01-24 at 14.55.00.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.24.48.png]]
 
-At the bottom of that view, select a User file to import for testing. Skip it if you will create users differently.
+At the bottom of that view, select a User file to import for testing. Skip it if you will create users differently. You can find a user file to import in the `sw360vagrant` project in the folder `shared`. After the user have been imported successfully, they should appear in the table view.
 
-[[screenshots/Screenshot 2020-01-24 at 14.55.12.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.24.53.png]]
 
-You can find a user file to import in the `sw360vagrant` project in the folder `shared`.
+After the user have been imported successfully, they should appear in the table view. You can logout for now and use one of the just added accounts (see below):
 
-[[screenshots/Screenshot 2020-01-24 at 14.55.38.png]]
-
-After the user have been imported successfully, they should appear in the table view.
-
-[[screenshots/Screenshot 2020-01-24 at 14.55.59.png]]
-
-After the user have been imported successfully, they should appear in the table view.
+[[screenshots/Screenshot 2020-08-13 at 20.24.58.png]]
 
 # Real Login
 
 One example user is `user@sw360.org` with the password `12345`. Note that in the import file with the example accounts, the passwort is provided with a hash. If you would like to generate new (salted) hashes, you can change your password and export the user list using the same portlet where you have imported the users. This functionality can be also used to migrate accounts between users.
 
-[[screenshots/Screenshot 2020-01-24 at 14.56.06.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.25.07.png]]
 
 After the successful login, SW360 will look as follows.
 
-[[screenshots/Screenshot 2020-01-24 at 14.56.16.png]]
-
-After the successful login, SW360 will look as in the following screenshot.
-
-[[screenshots/Screenshot 2020-01-24 at 14.56.33.png]]
-
-For example, click on `Projects` to see that no projects have been created so far ...
-
-[[screenshots/Screenshot 2020-01-24 at 14.57.08.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.27.32.png]]
