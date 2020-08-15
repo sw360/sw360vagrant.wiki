@@ -69,7 +69,7 @@ The go into >  `Publishing` > `Import` which shows like this:
 
 [[screenshots/Screenshot 2020-08-13 at 20.11.25.png]]
 
-Then, click on the plus sign in order to import the *.lar file for public pages. You will find the lar files in the `frontend/configuration` folder of the sw360 repository.
+Then, click on the plus sign in order to import the *.lar file for public pages. You will find the lar files in the [frontend/configuration](https://github.com/eclipse/sw360/tree/master/frontend/configuration) folder of the sw360 repository.
 
 [[screenshots/Screenshot 2020-08-13 at 20.23.15.png]]
 
