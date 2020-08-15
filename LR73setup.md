@@ -4,7 +4,7 @@ After successful installation, the vagrant ends like the following terminal outp
 
 Then if you open the server with the URL `https://localhost:8443/` the following screen should appear:
 
-[[screenshots/Screenshot 2020-08-13 at 20.07.32.png]]
+[[screenshots/Screenshot 2020-08-13 at 20.09.12.png]]
 
 Note that the actual image changes with every liferay version. If there is weird html output without images and plain text, then likely some port settings did not work and the pages generated have wrong URLs inside.
 
