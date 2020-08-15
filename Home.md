@@ -14,7 +14,7 @@ The vagrant project has changed according to the changes on the sw360 - basicall
 | 1.0  | 5 onwards  | 7.2  | 8  | Ubuntu 16.04 LTS  |
 | 2.0  | 11 onwards  | 7.3  | 11 | Ubuntu 18.04 LTS  |
 
-There is maybe more fine grained information about the fact commit IDs, if you would like to launch earlier versions, you would need to install a particular tag on a earlier version of sw360vagrant. If not, you will checkout the current master.
+There is maybe more fine grained information about the actual commit IDs, if you would like to launch earlier versions, you would need to install a particular tag of an earlier version of sw360vagrant. If not, you will checkout the current master.
 
 After the vagrant setup has finished, the Liferay server and the sw360 needs to be setup. depending which version you do use, select one of the following guides:
 
