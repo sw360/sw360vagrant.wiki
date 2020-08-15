@@ -108,7 +108,7 @@ Click the SW360 `Admin` menu which is at the right and selection the `User` item
 
 [[screenshots/Screenshot 2020-08-13 at 20.24.48.png]]
 
-At the bottom of that view, select a User file to import for testing. Skip it if you will create users differently. You can find a user file to import in the `sw360vagrant` project in the folder `shared`. After the user have been imported successfully, they should appear in the table view.
+At the bottom of that view, select a User file to import for testing. Skip it if you will create users differently. You can find a [user account import file](https://github.com/sw360/sw360vagrant/blob/master/shared/test_users_with_passwords_12345.csv) to import in the `sw360vagrant` project in the folder `shared`. After the user have been imported successfully, they should appear in the table view.
 
 [[screenshots/Screenshot 2020-08-13 at 20.24.53.png]]
 
