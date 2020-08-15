@@ -6,12 +6,17 @@ The vagrant setup installs an entire sw360 server inside one virtual machine. It
 * Hypervisor, most likely VirtualBox
 * Vagrant including plugin vagrant-aws, and if required, proxy
 
-The basic approach for running the setup is provided by the readme file of the project. Here you will find two main things: 
+The vagrant project has changed according to the changes on the sw360 - basically, which Liferay server has been used. Please refer to the following overview:
 
-1. Technical description of the sw360vagrant setup
-2. What to do after the sw360vagrant setup has been finished.
+| vagrant version  | sw360 version  | Liferay version  | OpenJDK  | Linux  |
+|---|---|---|---|---|
+| early days | 3.3 and 4.0.1  | 6.2  | 8  | Ubuntu 14.04 LTS |
+| 1.0  | 5 onwards  | 7.2  | 8  | Ubuntu 16.04 LTS  |
+| 2.0  | 11 onwards  | 7.3  | 11 | Ubuntu 18.04 LTS  |
 
-What to do after the sw360vagrant setup has finished, is described further below:
+There is maybe more fine grained information about the fact commit IDs, if you would like to launch earlier versions, you would need to install a particular tag on a earlier version of sw360vagrant. If not, you will checkout the current master.
+
+After the vagrant setup has finished, the Liferay server and the sw360 needs to be setup. depending which version you, select one of the following guides:
 
 * [[Setup of Liferay 7.2]]
 * [[Setup of Liferay 7.3]]
