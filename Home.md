@@ -16,7 +16,7 @@ The vagrant project has changed according to the changes on the sw360 - basicall
 
 There is maybe more fine grained information about the fact commit IDs, if you would like to launch earlier versions, you would need to install a particular tag on a earlier version of sw360vagrant. If not, you will checkout the current master.
 
-After the vagrant setup has finished, the Liferay server and the sw360 needs to be setup. depending which version you, select one of the following guides:
+After the vagrant setup has finished, the Liferay server and the sw360 needs to be setup. depending which version you do use, select one of the following guides:
 
 * [[Setup of Liferay 7.2]]
 * [[Setup of Liferay 7.3]]
