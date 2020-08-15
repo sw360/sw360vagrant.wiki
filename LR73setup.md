@@ -47,13 +47,15 @@ Finally, sice Liferay 7.3 some of the bundled modules need to be activated:
 * jquery
 * font awesome
 
-In oder to do this, please select from the `Configuration` >  `System Settings` > `Third Party` and go to jquery:
+In oder to do this, please select from the `Configuration` >  `System Settings` > `Third Party` and go to jquery, select the enablement and click on Update:
 
 [[screenshots/Screenshot 2020-08-13 at 20.27.08.png]]
 
 Do the same for Font Awesome:
 
 [[screenshots/Screenshot 2020-08-13 at 20.27.13.png]]
+
+Note that you need to reload the browser or load a new browser window to take changes to effect.
 
 # Setup SW360 for Liferay: Import *.lar Files
 
