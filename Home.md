@@ -15,6 +15,7 @@ The vagrant project has changed according to the changes on the sw360 - basicall
 | 2.0  | 11.0 - 12.0 including  | 7.3  | 11 | Ubuntu 18.04 LTS  |
 | post 2.0 - pre 2.1  | first commit after 12.0, last commit before 13.0  | 7.3  | 11 | Ubuntu 18.04 LTS  |
 | 2.1 | 13.0 including  | 7.3  | 11 | Ubuntu 18.04 LTS  |
+| 2.2 | 13.1 including  | 7.3  | 11 | Ubuntu 18.04 LTS  |
 
 There is maybe more fine grained information about the actual commit IDs, if you would like to launch earlier versions, you would need to install a particular tag of an earlier version of sw360vagrant. If not, you will checkout the current master.
 
