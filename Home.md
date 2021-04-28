@@ -8,15 +8,15 @@ The vagrant setup installs an entire sw360 server inside one virtual machine. It
 
 The vagrant project has changed according to the changes on the sw360 - basically, which Liferay server has been used. Please refer to the following overview:
 
-| vagrant version  | sw360 version  | Liferay version  | OpenJDK  | Linux  |
-|---|---|---|---|---|
-| early days | 3.3 and 4.0.1  | 6.2  | 8  | Ubuntu 14.04 LTS |
-| 1.0  | 5 onwards  | 7.2  | 8  | Ubuntu 16.04 LTS  |
-| 2.0  | 11.0 - 12.0 including  | 7.3  | 11 | Ubuntu 18.04 LTS  |
-| post 2.0 - pre 2.1  | first commit after 12.0, last commit before 13.0  | 7.3  | 11 | Ubuntu 18.04 LTS  |
-| 2.1 | 13.0 including  | 7.3  | 11 | Ubuntu 18.04 LTS  |
-| 2.2 | 13.1 including  | 7.3.3  | 11 | Ubuntu 18.04 LTS  |
-| 3.0 | 13.2 including  | 7.3.4  | 11 | Ubuntu 20.04 LTS and couchdb311 |
+| vagrant version  | sw360 version  | Liferay version  | OpenJDK  | Linux  | Remarks |
+|---|---|---|---|---|---|
+| early days | 3.3 and 4.0.1  | 6.2  | 8  | Ubuntu 14.04 LTS | |
+| 1.0  | 5 onwards  | 7.2  | 8  | Ubuntu 16.04 LTS  | |
+| 2.0  | 11.0 - 12.0 including  | 7.3  | 11 | Ubuntu 18.04 LTS  | |
+| post 2.0 - pre 2.1  | first commit after 12.0, last commit before 13.0  | 7.3  | 11 | Ubuntu 18.04 LTS  | |
+| 2.1 | 13.0 including  | 7.3  | 11 | Ubuntu 18.04 LTS  | |
+| 2.2 | 13.1 including  | 7.3.3  | 11 | Ubuntu 18.04 LTS  | |
+| 3.0 | 13.2 including  | 7.3.4  | 11 | Ubuntu 20.04 LTS | with couchdb 3.1.1 |
 
 There is maybe more fine grained information about the actual commit IDs, if you would like to launch earlier versions, you would need to install a particular tag of an earlier version of sw360vagrant. If not, you will checkout the current master.
 
